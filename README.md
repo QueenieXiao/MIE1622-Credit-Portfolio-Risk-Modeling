@@ -62,11 +62,8 @@ MC • KDE • Normal Approximation
 ## Log-Scale Density of Portfolio Losses
 
 <p align="center">
-
-<img src="Log-Scale Density Plot of Loss Tail - Portfolio 1.png" width="420">
-
-<img src="Log-Scale Density Plot of Loss Tail - Portfolio 2.png" width="420">
-
+<img src="Xiangyin_Xiao_Code_and_Pictures_Assignment_3/Log-Scale Density Plot of Loss Tail - Portfolio 1.png" width="420">
+<img src="Xiangyin_Xiao_Code_and_Pictures_Assignment_3/Log-Scale Density Plot of Loss Tail - Portfolio 2.png" width="420">
 </p>
 
 The Monte Carlo simulation accurately reproduces the portfolio loss distribution, while KDE captures heavy-tailed behaviour more effectively than the normal approximation. Portfolio 2 exhibits a noticeably lighter tail due to improved diversification.
@@ -76,11 +73,8 @@ The Monte Carlo simulation accurately reproduces the portfolio loss distribution
 ## Tail Risk Distribution
 
 <p align="center">
-
-<img src="Tail-Focused Loss Distribution - Portfolio 1.png" width="420">
-
-<img src="Tail-Focused Loss Distribution - Portfolio 2.png" width="420">
-
+<img src="Xiangyin_Xiao_Code_and_Pictures_Assignment_3/Tail-Focused Loss Distribution - Portfolio 1.png" width="420">
+<img src="Xiangyin_Xiao_Code_and_Pictures_Assignment_3/Tail-Focused Loss Distribution - Portfolio 2.png" width="420">
 </p>
 
 Tail-focused analysis highlights the impact of concentration risk. Portfolio 1 produces substantially larger extreme losses, whereas equal-value allocation in Portfolio 2 significantly reduces tail exposure.
